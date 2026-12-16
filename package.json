@@ -1,0 +1,56 @@
+{
+  "name": "nextjs-stripe-subscriptions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Next.js App Router starter for production-correct Stripe one-time payments, subscriptions, webhooks, and the Customer Portal.",
+  "license": "MIT",
+  "author": "Muhammad Irfan Nazarudin",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/irfannazarudin/nextjs-stripe-subscriptions.git"
+  },
+  "keywords": [
+    "nextjs",
+    "stripe",
+    "subscriptions",
+    "stripe-checkout",
+    "stripe-webhooks",
+    "customer-portal",
+    "app-router",
+    "typescript",
+    "tailwindcss",
+    "starter"
+  ],
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "stripe:setup": "node --env-file-if-exists=.env.local scripts/setup-stripe.mts",
+    "stripe:listen": "stripe listen --forward-to localhost:3000/api/webhooks/stripe"
+  },
+  "dependencies": {
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "stripe": "^23.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
