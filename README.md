@@ -5,6 +5,8 @@ A Next.js App Router starter that handles Stripe payments correctly: one-time pu
 [![CI](https://github.com/irfannazarudin/nextjs-stripe-subscriptions/actions/workflows/ci.yml/badge.svg)](https://github.com/irfannazarudin/nextjs-stripe-subscriptions/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+![Pricing page of the starter, with monthly and yearly subscription plans and a one-time credit pack](docs/pricing.png)
+
 ## Features
 
 - **One-time payments** with Stripe Checkout: a 100-credit pack granted once the payment is confirmed. Delayed payment methods are handled through `checkout.session.async_payment_succeeded`.
